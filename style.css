@@ -12,3 +12,4 @@ nav a:hover { color: #38bdf8; }
 .card { width: 180px; padding: 30px; background: white; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
 .card:hover { transform: translateY(-5px); }
 html { scroll-behavior: smooth; }
+#education { text-align: center; padding: 60px 20px; }
