@@ -27,3 +27,4 @@ nav { position: sticky; top: 0; }
 section { scroll-margin-top: 70px; }
 .card { transition: transform 0.3s; }
 input:focus, textarea:focus { outline: 2px solid #38bdf8; }
+textarea { min-height: 120px; resize: vertical; }
