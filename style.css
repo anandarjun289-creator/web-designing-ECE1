@@ -19,3 +19,4 @@ html { scroll-behavior: smooth; }
 form { display: flex; flex-direction: column; gap: 12px; max-width: 400px; margin: 20px auto; }
 input, textarea { padding: 10px; border: 1px solid #ccc; border-radius: 5px; }
 button { padding: 10px; background: #111827; color: white; border: none; border-radius: 5px; cursor: pointer; }
+button:hover { background: #0284c7; }
