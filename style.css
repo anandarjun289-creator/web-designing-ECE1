@@ -16,3 +16,4 @@ html { scroll-behavior: smooth; }
 #hobbies { text-align: center; padding: 60px 20px; background: #e0f2fe; }
 #goal { text-align: center; padding: 60px 20px; }
 #contact { text-align: center; padding: 60px 20px; background: #f3f4f6; }
+form { display: flex; flex-direction: column; gap: 12px; max-width: 400px; margin: 20px auto; }
