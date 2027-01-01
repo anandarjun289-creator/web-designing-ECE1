@@ -13,3 +13,4 @@ nav a:hover { color: #38bdf8; }
 .card:hover { transform: translateY(-5px); }
 html { scroll-behavior: smooth; }
 #education { text-align: center; padding: 60px 20px; }
+#hobbies { text-align: center; padding: 60px 20px; background: #e0f2fe; }
