@@ -1,2 +1,5 @@
 * { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: Arial, sans-serif; line-height: 1.6; }
+nav { display: flex; justify-content: space-between; align-items: center; padding: 15px 30px; background: #111827; color: white; }
+nav ul { display: flex; gap: 20px; list-style: none; }
+nav a { color: white; text-decoration: none; }
